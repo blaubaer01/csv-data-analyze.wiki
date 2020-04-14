@@ -1,8 +1,7 @@
 Welcome to the csv-data-analyze wiki!
 
-csv-data-analyze tool works on shell.
-
-
+csv-data-analyze tool works on shell. 
+This is an open source project and is subject to the guidelines of GPL V3
 
 It is necessary to install the package Pandas, Matplotlib, os, scipy.
 
