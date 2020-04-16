@@ -1,16 +1,28 @@
-Welcome to the csv-data-analyze wiki!
+# **Welcome to the csv-data-analyze wiki!**
 
-csv-data-analyze tool works on shell. 
-This is an open source project and is subject to the guidelines of GPL V3
+This is an Python3-Project of Ricky Helfgen.
 
-It is necessary to install the package Pandas, Matplotlib, os, scipy.
+**csv-data-analyze** tool works on shell.(this keeps it simple, but functions are strong)
+ 
+_This project is open source and is subject to the guidelines of GPL V3._
 
-Currently functions:
+It is necessary to install additional the packages:
+-Pandas, 
+-Matplotlib, 
+-os, 
+-scipy, 
+-pyspc
 
--read csv
--simple analyse
--set filter /save csv with filter
--analyze describe statistics/ graphical plots / statistics tests
+# ### Currently functions:
+# -read CSV-File
+This includes an preview of the CSV-document.
+
+# -simple analyse
+get an overview about the structure, which data formats, preview in an HTML-Document is possible.
+
+# -set filter and save modified csv with filter
+
+# -analyse describe statistics/ graphical plots / statistics tests
 
 graphical plots:
 - bar chart
@@ -19,4 +31,11 @@ graphical plots:
 - scatter plot
 - boxplot
 - histogram
+- MR-Chart
+
+tests:
+- test to normal distribution
+- f-test
+- t-test
+
 
