@@ -30,10 +30,11 @@ graphical plots:
 - bar chart
 - pie chart
 - line plot
-- scatter plot
+- scatter plot/regression plot
 - boxplot
 - histogram
 - MR-Chart
+- swarm-plot
 
 tests:
 - test to normal distribution
