@@ -12,6 +12,8 @@ It is necessary to install additional the packages:
 -os, 
 -scipy, 
 -pyspc
+-Numpy
+-seaborn
 
 # ### Currently functions:
 # -read CSV-File
