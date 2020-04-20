@@ -24,6 +24,8 @@ It is necessary to install additional the packages:
  pip install numpy
 * -seaborn
  pip install seaborn
+* -outlier
+ pip install outlier_utils
 
 Currently functions:
 Root-functions:
