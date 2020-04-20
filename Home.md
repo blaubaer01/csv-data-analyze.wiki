@@ -7,13 +7,23 @@ This is an Python3-Project of Ricky Helfgen.
 _This project is open source and is subject to the guidelines of GPL V3._
 
 It is necessary to install additional the packages:
--Pandas, 
--Matplotlib, 
--os, 
--scipy, 
+-Pandas,
+pip install pandas
+ubuntu: sudo apt install python3-pandas 
+-Matplotlib,
+pip install --user matplotlib
+ubuntu: sudo apt install python3-matplotlib 
+-os,
+pip install os-sys 
+-scipy,
+pip install scipy 
 -pyspc
+pip install pyspc
+linux / download package from github.com /unzip /sudo python3 setup.py install
 -Numpy
+pip install numpy
 -seaborn
+pip install seaborn
 
 Currently functions:
 Root-functions:
