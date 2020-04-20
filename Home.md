@@ -56,24 +56,3 @@ Statistics Analyze
        -Outlier Test / still opben
     
 
-
-# -set filter and save modified csv with filter
-
-# -analyse describe statistics/ graphical plots / statistics tests
-
-graphical plots:
-- bar chart
-- pie chart
-- line plot
-- scatter plot/regression plot
-- boxplot
-- histogram
-- MR-Chart
-- swarm-plot
-
-tests:
-- test to normal distribution
-- f-test
-- t-test
-
-
