@@ -29,7 +29,7 @@ It is necessary to install additional the packages:
 
 Currently functions:
 Root-functions:
-*    -read CSV-File with overview of csv files in the root folder
+*    -read CSV-File with overview of csv files in the root folder /done
 *    -set properties of the table: 
 *   *   -includes an preview of the CSV-document / done
 * *     -setting data type / done
