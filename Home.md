@@ -62,8 +62,8 @@ Statistics Analyze:
 *        -shapiro test to normal-distribution / done
 *        -correlation between value of all columns /done
 *        -t-test /done
-*        -f-test / still in work
-*        -ANOVA / still open
-*        -Outlier Test / still open
+*        -f-test / done
+*        -ANOVA / done /full nested still open
+*        -Outlier Test / done
     
 
