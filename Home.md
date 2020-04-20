@@ -15,44 +15,45 @@ It is necessary to install additional the packages:
 -Numpy
 -seaborn
 
-# ### Currently functions:
+Currently functions:
 Root-functions:
-# -read CSV-File with overview of csv files in the root folder
-# set properties of the table: 
-  -includes an preview of the CSV-document / done
-  -setting data type / done
-  -set filter is possible / done
+*    -read CSV-File with overview of csv files in the root folder
+*    -set properties of the table: 
+*   *   -includes an preview of the CSV-document / done
+* *     -setting data type / done
+* *     -set filter is possible / done
 
 Table-functions:
-  - Preview
-     -single preview /done
-     -datatype /done
-     -missing data view / done
-     -show table in HTML-Browser / done
-  - add column /still open
-  - merge table / still open
-  - filter table / still open
-Statistics Analyze
-  - simple descriptive statistics
-      -all columns / done
-      -only numerical data's / done
-      -one column only / done
-  -graphical view
-      -bar chart /done
-      -pie chart / done
-      -histogram /done
-      -QQ-Plot / done
-      -Line Chart / done
-      -Group Plot / done
-      -scatter Plot / done
-      -categorical Plots / done
-      -MR-Chart / done
-   -tests
-       -shapiro test to normal-distribution / done
-       -correlation between value of all columns /done
-       -t-test /done
-       -f-test / still in work
-       -ANOVA / still open
-       -Outlier Test / still opben
+  * - Preview
+*      * -single preview /done
+* *      -datatype /done
+* *      -missing data view / done
+* *      -show table in HTML-Browser / done
+*   - add column /still open
+*   - merge table / still open
+*   - filter table / still open
+
+Statistics Analyze:
+  * - simple descriptive statistics
+*       -all columns / done
+*       -only numerical data's / done
+*       -one column only / done
+*   -graphical view
+*       -bar chart /done
+*       -pie chart / done
+*       -histogram /done
+*       -QQ-Plot / done
+*       -Line Chart / done
+*       -Group Plot / done
+*       -scatter Plot / done
+*       -categorical Plots / done
+*       -MR-Chart / done
+   * -tests
+*        -shapiro test to normal-distribution / done
+*        -correlation between value of all columns /done
+*        -t-test /done
+*        -f-test / still in work
+*        -ANOVA / still open
+*        -Outlier Test / still open
     
 
