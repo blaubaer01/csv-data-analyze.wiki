@@ -26,6 +26,7 @@ It is necessary to install additional the packages:
  pip install seaborn
 * -outlier
  pip install outlier_utils
+ linux / download package / unzip / sudo python3 setup.py install
 
 Currently functions:
 Root-functions:
