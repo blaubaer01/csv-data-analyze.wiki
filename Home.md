@@ -49,7 +49,7 @@ Table-functions:
 *   - filter table / still open
 
 Statistics Analyze:
-  * - simple descriptive statistics
+  * - simple descriptive statistics / done
 *       -all columns / done
 *       -only numerical data's / done
 *       -one column only / done
@@ -70,6 +70,6 @@ Statistics Analyze:
 *        -f-test / done
 *        -ANOVA / done /full nested still open
 *        -Outlier Test / done
-   * - Capability Analysis (includes Graph and Values)
+   * - Capability Analysis (includes Graph and Values) /done
 
 
