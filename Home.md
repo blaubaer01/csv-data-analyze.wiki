@@ -27,6 +27,8 @@ It is necessary to install additional the packages:
 * -outlier
  pip install outlier_utils
  linux / download package / unzip / sudo python3 setup.py install
+* -statsmodels
+ pip install statsmodels
 
 Currently functions:
 Root-functions:
@@ -68,5 +70,6 @@ Statistics Analyze:
 *        -f-test / done
 *        -ANOVA / done /full nested still open
 *        -Outlier Test / done
-    
+   * - Capability Analysis (includes Graph and Values)
+
 
