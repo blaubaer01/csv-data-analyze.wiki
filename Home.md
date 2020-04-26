@@ -44,8 +44,8 @@ Table-functions:
 * *      -datatype /done
 * *      -missing data view / done
 * *      -show table in HTML-Browser / done
-*   - add column /still open
-*   - merge table / still open
+*   - append csv-file / done
+*   - merge csv-file / done
 *   - filter table / still open
 
 Statistics Analyze:
@@ -71,5 +71,5 @@ Statistics Analyze:
 *        -ANOVA / done /full nested still open
 *        -Outlier Test / done
    * - Capability Analysis (includes Graph and Values) /done
-
+   * - linear regression Analysis (includes Graph and Values / done
 
