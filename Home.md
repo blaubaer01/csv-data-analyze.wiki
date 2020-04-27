@@ -73,3 +73,6 @@ Statistics Analyze:
    * - Capability Analysis (includes Graph and Values) /done
    * - linear regression Analysis (includes Graph and Values / done
 
+More Infos under:
+german language:[HowTo Side of csv-data-analyze](http://www-reh-webdesign.de/csv-data-analyze/howto/csv-data-analyze-de.html)
+english language:[HowTo Side of csv-data-analyze](http://www-reh-webdesign.de/csv-data-analyze/howto/csv-data-analyze-en.html)
