@@ -68,11 +68,15 @@ Statistics Analyze:
 *        -correlation between value of all columns /done
 *        -t-test /done
 *        -f-test / done
-*        -ANOVA / done /full nested still open
+*        -ANOVA
+*            - one way / done
+*            - two way / done
 *        -Outlier Test / done
    * - Capability Analysis (includes Graph and Values) /done
    * - linear regression Analysis (includes Graph and Values / done
-
+   * - MSA
+*        -V1 / done
+*        _V2 / done
 More Infos under:
 
 german language:
