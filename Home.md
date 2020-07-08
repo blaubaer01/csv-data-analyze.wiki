@@ -1,34 +1,36 @@
-# **Welcome to the csv-data-analyze wiki!**
+## **Welcome to the csv-data-analyze wiki!**
 
-This is an Python3-Project of Ricky Helfgen.
+CSV-Data-Analyze is an Python3-Project of Ricky Helfgen.
 
-**csv-data-analyze** tool works on shell.(this keeps it simple, but functions are strong)
- 
 _This project is open source and is subject to the guidelines of GPL V3._
 
-It is necessary to install additional the packages:
+**csv-data-analyze.py** tool works on shell.(this keeps it simple, but functions are strong)
+
+It is necessary to install the following additional the packages:
+
 * -Pandas,
- pip install pandas
- ubuntu: sudo apt install python3-pandas 
+ `pip install pandas`
+ (ubuntu: sudo apt install python3-pandas) 
 * -Matplotlib,
- pip install --user matplotlib
- ubuntu: sudo apt install python3-matplotlib 
+ `pip install --user matplotlib`
+ (ubuntu: sudo apt install python3-matplotlib) 
 * -os,
- pip install os-sys 
+ `pip install os-sys` 
 * -scipy,
- pip install scipy 
-* -pyspc
- pip install pyspc
- linux / download package from github.com /unzip /sudo python3 setup.py install
-* -Numpy
- pip install numpy
+ `pip install scipy` 
+* -numpy
+ `pip install numpy`
 * -seaborn
- pip install seaborn
+ `pip install seaborn`
 * -outlier
- pip install outlier_utils
- linux / download package / unzip / sudo python3 setup.py install
+ `pip install outlier_utils` 
+ (or linux / download package / unzip / sudo python3 setup.py install)
 * -statsmodels
- pip install statsmodels
+ `pip install statsmodels`
+
+Easy Way to use the program is to use the Anaconda Environment [Anaconda Installation](https://www.anaconda.com/ "Anaconda's Homepage")
+
+
 
 Currently functions:
 Root-functions:
