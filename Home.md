@@ -30,6 +30,17 @@ It is necessary to install the following additional the packages:
 
 The 'Easy Way' to use the program is to use the Anaconda Environment [Anaconda Installation](https://www.anaconda.com/ "Anaconda's Homepage")
 
+Anaconda run on Windows/Linux and MacOS
+Downloadlink: https://www.anaconda.com/products/individual
+
+After installation:
+
+1. Start the Anaconda-Software
+2. Change into the Enviroments area (left side menu)
+3. Push the triangle behind the base(root) Button
+4. Select 'Open Terminal'
+5. Input command: conda install pip
+6. Input command: pip intall outlier-utils
 
 
 Currently functions:
