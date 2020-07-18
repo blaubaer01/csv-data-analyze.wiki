@@ -56,23 +56,23 @@ To start the 'csv-data-analyse.py'
 
 
 
-### Currently program functions:
+## Currently program functions:
 
-# create_random_data:
+### create_random_data:
 
 
-# file_functions:
+### file_functions:
 
 read file
 
 close file
 
-# table_functions:
+### table_functions:
 
 
-# mathematical_functions:
+### mathematical_functions:
 
-# statistical_functions:
+### statistical_functions:
 
 
 
