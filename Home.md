@@ -58,13 +58,12 @@ To start the 'csv-data-analyse.py'
 
 ## Currently program functions:
 
-### create_random_data:
+### create random data:
+With this function you have the possibility to create mathematical random data's.
 
 
 ### file_functions:
-
 read file
-
 close file
 
 ### table_functions:
