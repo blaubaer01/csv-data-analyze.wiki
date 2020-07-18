@@ -28,7 +28,7 @@ It is necessary to install the following additional the packages:
 * -statsmodels
  `pip install statsmodels`
 
-Easy Way to use the program is to use the Anaconda Environment [Anaconda Installation](https://www.anaconda.com/ "Anaconda's Homepage")
+The 'Easy Way' to use the program is to use the Anaconda Environment [Anaconda Installation](https://www.anaconda.com/ "Anaconda's Homepage")
 
 
 
