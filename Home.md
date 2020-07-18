@@ -46,11 +46,9 @@ Start the Program into Anaconda Environment:
 
 To start the 'csv-data-analyse.py'
 
-You have to navigate to the program folder:
-
-Start the terminal
-
-Then start the program with the command:
+1. You have to navigate to the program folder:
+2. Start the terminal
+3. Then start the program with the command:
 
 `cd 'program folder name'`
 
@@ -58,18 +56,23 @@ Then start the program with the command:
 
 
 
-Currently program functions:
+### Currently program functions:
 
-file_functions:
+# create_random_data:
+
+
+# file_functions:
+
 read file
+
 close file
 
-table_functions:
+# table_functions:
 
 
-mathematical_functions:
+# mathematical_functions:
 
-statistical_functions:
+# statistical_functions:
 
 
 
