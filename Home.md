@@ -42,54 +42,37 @@ After installation:
 5. Input command: conda install pip
 6. Input command: pip intall outlier-utils
 
+Start the Program into Anaconda Environment:
 
-Currently functions:
-Root-functions:
-*    -read CSV-File with overview of csv files in the root folder /done
-*    -set properties of the table: 
-*   *   -includes an preview of the CSV-document / done
-* *     -setting data type / done
-* *     -set filter is possible / done
+To start the 'csv-data-analyse.py'
 
-Table-functions:
-  * - Preview
-*      * -single preview /done
-* *      -datatype /done
-* *      -missing data view / done
-* *      -show table in HTML-Browser / done
-*   - append csv-file / done
-*   - merge csv-file / done
-*   - filter table / still open
+You have to navigate to the program folder:
 
-Statistics Analyze:
-  * - simple descriptive statistics / done
-*       -all columns / done
-*       -only numerical data's / done
-*       -one column only / done
-*   -graphical view
-*       -bar chart /done
-*       -pie chart / done
-*       -histogram /done
-*       -QQ-Plot / done
-*       -Line Chart / done
-*       -Group Plot / done
-*       -scatter Plot / done
-*       -categorical Plots / done
-*       -MR-Chart / done
-   * -tests
-*        -shapiro test to normal-distribution / done
-*        -correlation between value of all columns /done
-*        -t-test /done
-*        -f-test / done
-*        -ANOVA
-*            - one way / done
-*            - two way / done
-*        -Outlier Test / done
-   * - Capability Analysis (includes Graph and Values) /done
-   * - linear regression Analysis (includes Graph and Values / done
-   * - MSA
-*        -V1 / done
-*        _V2 / done
+Start the terminal
+
+Then start the program with the command:
+
+>> cd 'program folder name'
+
+>> python csv-data-analyse.py 
+
+
+
+Currently program functions:
+
+file_functions:
+read file
+close file
+
+table_functions:
+
+
+mathematical_functions:
+
+statistical_functions:
+
+
+
 More Infos under:
 
 german language:
