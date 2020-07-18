@@ -52,9 +52,9 @@ Start the terminal
 
 Then start the program with the command:
 
->> cd 'program folder name'
+`cd 'program folder name'`
 
->> python csv-data-analyse.py 
+`python csv-data-analyse.py` 
 
 
 
