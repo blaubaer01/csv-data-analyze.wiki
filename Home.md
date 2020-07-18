@@ -59,7 +59,7 @@ To start the 'csv-data-analyse.py'
 ## Currently program functions:
 
 ### create random data:
-With this function you have the possibility to create mathematical random data's.
+[With this function you have the possibility to ceate random data's and save the into a CSV - File](https://github.com/blaubaer01/csv-data-analyze/wiki/Create-random-data-with-numpy-and-pandas)
 
 
 ### file_functions:
