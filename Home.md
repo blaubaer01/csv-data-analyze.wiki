@@ -59,22 +59,22 @@ To start the 'csv-data-analyse.py'
 ## Currently program functions:
 
 ### create random data:
-[With this function you have the possibility to ceate random data's and save the into a CSV - File](https://github.com/blaubaer01/csv-data-analyze/wiki/Create-random-data-with-numpy-and-pandas)
+[With this function you have the possibility to create random data's and save the into a CSV - File](https://github.com/blaubaer01/csv-data-analyze/wiki/Create-random-data-with-numpy-and-pandas)
 
 
-### file_functions:
+### File functions:
 
 [Read File](https://github.com/blaubaer01/csv-data-analyze/wiki/Read-CSV-File)
 
 [Save CSV -file](https://github.com/blaubaer01/csv-data-analyze/wiki/save-CSV-file)
 
-### table_functions:
+### Table functions:
 
+### Mathematical functions:
 
-### mathematical_functions:
+### Statistical functions:
 
-### statistical_functions:
-
+### Plotting / graphical analyse function:
 
 
 More Infos under:
