@@ -66,7 +66,7 @@ To start the 'csv-data-analyse.py'
 
 [Read File](https://github.com/blaubaer01/csv-data-analyze/wiki/Read-CSV-File)
 
-close file
+[Save CSV -file](https://github.com/blaubaer01/csv-data-analyze/wiki/save-CSV-file)
 
 ### table_functions:
 
