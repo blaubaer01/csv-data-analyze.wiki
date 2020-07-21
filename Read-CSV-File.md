@@ -12,8 +12,14 @@ By choose a file you get an overview about the first two rows and the following 
 3. is there an header in this file
 
 
+If you have answered these questions you get an overview about the column-names with the current data types.
 
-after answer this questions you get an overview of the data's in the file. 
+Now you have the possibility to **change data type** (as possible), **set filter** (as possible) and **sort by column** (as possible).  
+
+![change data type](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/change_data_type.png)
+
+
+After that you get an overview of the data's in the file. 
 
 You have the possibility to see it into terminal or by print into an html-file.
 
