@@ -73,7 +73,7 @@ To start the 'csv-data-analyse.py'
 1. [preview](https://github.com/blaubaer01/csv-data-analyze/wiki/Preview)
 2. append csv file
 3. merge csv file
-4. set filter
+4. [set filter](https://github.com/blaubaer01/csv-data-analyze/wiki/Set-Filter)
 5. sort by column
 6. transpose table
 7. crosstable
