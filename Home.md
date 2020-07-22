@@ -70,7 +70,7 @@ To start the 'csv-data-analyse.py'
 
 ### Table functions:
 
-1. preview
+1. [preview](https://github.com/blaubaer01/csv-data-analyze/wiki/Preview)
 2. append csv file
 3. merge csv file
 4. set filter
