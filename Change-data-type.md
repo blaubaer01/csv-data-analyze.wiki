@@ -2,6 +2,6 @@
 
 To change data type you have to choose the new requested data type and after that the requested column.
 
-Some change are not possible. Examples: from float to integer, or some types of datetime formats....
+Some changes are not possible. Examples: from float to integer, or some types of datetime formats....
 
 ![change data type](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/chnage_data_type.png)
