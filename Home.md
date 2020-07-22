@@ -90,7 +90,7 @@ easy table calculation --> table functions number 8
 
 ### Statistical functions:
 
-1. simple descriptive statistics
+1. [simple descriptive statistitcs](https://github.com/blaubaer01/csv-data-analyze/wiki/simple-descriptive-statistic)
 2. graphical view
 3. tests
 4. process capability analysis
