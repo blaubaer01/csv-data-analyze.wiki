@@ -70,12 +70,37 @@ To start the 'csv-data-analyse.py'
 
 ### Table functions:
 
+1. preview
+2. append csv file
+3. merge csv file
+4. set filter
+5. sort by column
+6. transpose table
+7. crosstable
+8. easy table calculation
+9. add sequence number column
+10. convert datetime column
+11. get calendar info
+12. delete or replace value/characters
+13. melt columns
+
 ### Mathematical functions:
+
+easy table calculation --> table functions number 8
 
 ### Statistical functions:
 
+1. simple descriptive statistics
+2. graphical view
+3. tests
+4. process capability analysis
+5. linear regression analysis
+6. MSA (Measurement System Analysis)
+7. contingency table
+
 ### Plotting / graphical analyse function:
 
+graphical view --> Statistical functions number 2
 
 More Infos under:
 
