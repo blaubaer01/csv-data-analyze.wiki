@@ -71,7 +71,7 @@ To start the 'csv-data-analyse.py'
 ### Table functions:
 
 1. [preview](https://github.com/blaubaer01/csv-data-analyze/wiki/Preview)
-2. append csv file
+2. [append csv table](https://github.com/blaubaer01/csv-data-analyze/wiki/Append-CSV-table)
 3. merge csv file
 4. [set filter](https://github.com/blaubaer01/csv-data-analyze/wiki/Set-Filter)
 5. [sort by column](https://github.com/blaubaer01/csv-data-analyze/wiki/Sort-by-column)
