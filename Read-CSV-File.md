@@ -14,7 +14,7 @@ By choose a file you get an overview about the first two rows and the following 
 
 If you have answered these questions you get an overview about the column-names with the current data types.
 
-Now you have the possibility to **[change data type](https://github.com/blaubaer01/csv-data-analyze/wiki/Change-data-type)** (as possible), **set filter** (as possible) and **sort by column** (as possible).  
+Now you have the possibility to **[change data type](https://github.com/blaubaer01/csv-data-analyze/wiki/Change-data-type)** (as possible), **[set filter](https://github.com/blaubaer01/csv-data-analyze/wiki/Set-Filter)** (as possible) and **sort by column** (as possible).  
 
 ![change data type](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/change_data_type.png)
 
