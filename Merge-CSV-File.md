@@ -15,7 +15,7 @@ Options:
 
 Then choose the key-index columns. 
 
-Important **currently both key-index columns need the same index-name**
+! Important !: **currently both key-index columns need the same index-name**
 
 After that the tables will be merged with both columns.
 
