@@ -13,7 +13,9 @@ Options:
 3. inner join left (all data's from the first table, from the second only by accordance)
 4. inner left join (all data's from the second table, from the first only by accordance)
 
-Then choose the key-index columns.
+Then choose the key-index columns. 
+
+Important **currently both key-index columns need the same index-name**
 
 After that the tables will be merged with both columns.
 
