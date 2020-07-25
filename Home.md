@@ -96,7 +96,7 @@ easy table calculation --> table functions number 8
 4. process capability analysis
 5. linear regression analysis
 6. MSA (Measurement System Analysis)
-7. contingency table
+7. [contingency table](https://github.com/blaubaer01/csv-data-analyze/wiki/Contingengy-table-function)
 
 ### Plotting / graphical analyse function:
 
