@@ -8,8 +8,15 @@ Therefore you have to choose the two columns.
 After your choice you can choose 2 views.
 
 1. sum-table
+
+![picture crosstable with sum](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/crosstable_sum.png)
+
+
 2. percent-table 
 
+![picture crosstable with percent](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/crosstable_percent.png)
+
+Example
 
 ![picture crosstable](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/crosstable.png)
 
