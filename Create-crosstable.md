@@ -22,4 +22,4 @@ Example
 
 [More about crosstable statistic - read into wikipedia](https://en.wikipedia.org/wiki/Contingency_table)
 
-Into the statistic analyze function **point 7. contingency** table you will have the further analyse possibility. 
+Into the statistic analyze function **point 7. contingency table** you will have the further analyse possibility. 
