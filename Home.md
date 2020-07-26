@@ -77,7 +77,7 @@ To start the 'csv-data-analyse.py'
 5. [sort by column](https://github.com/blaubaer01/csv-data-analyze/wiki/Sort-by-column)
 6. [transpose table](https://github.com/blaubaer01/csv-data-analyze/wiki/Transpose-Table)
 7. [crosstable](https://github.com/blaubaer01/csv-data-analyze/wiki/Create-crosstable)
-8. easy table calculation
+8. [easy table calculation](https://github.com/blaubaer01/csv-data-analyze/wiki/Easy-table-calculation)
 9. add sequence number column
 10. convert datetime column
 11. get calendar info
@@ -86,7 +86,7 @@ To start the 'csv-data-analyse.py'
 
 ### Mathematical functions:
 
-easy table calculation --> table functions number 8
+[easy table calculation](https://github.com/blaubaer01/csv-data-analyze/wiki/Easy-table-calculation) --> table functions number 8
 
 ### Statistical functions:
 
