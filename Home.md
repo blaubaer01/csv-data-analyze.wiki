@@ -83,6 +83,7 @@ To start the 'csv-data-analyse.py'
 11. get calendar info
 12. delete or replace value/characters
 13. melt columns
+14. rename column
 
 ### Mathematical functions:
 
