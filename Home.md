@@ -84,6 +84,7 @@ To start the 'csv-data-analyse.py'
 12. delete or replace value/characters
 13. melt columns
 14. rename column
+15. save to CSV-file
 
 ### Mathematical functions:
 
