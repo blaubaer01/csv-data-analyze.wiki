@@ -1,9 +1,9 @@
 ### csv-data-analyze - graphical view
 
-There are many diffenrent graphical function based on matplotlib and seaborn functions available.
+There are many different graphical function based on matplotlib and seaborn functions available.
 
-1. Barchart
-2. Piechart
+1. Bar chart
+2. Pie chart
 3. Histogram
 4. Q-Q-Plot
 5. Line-chart (Time Series Plot)
