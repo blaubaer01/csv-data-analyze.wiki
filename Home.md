@@ -93,7 +93,7 @@ To start the 'csv-data-analyse.py'
 ### Statistical functions:
 
 1. [simple descriptive statistitcs](https://github.com/blaubaer01/csv-data-analyze/wiki/simple-descriptive-statistic)
-2. graphical view
+2. [graphical view](https://github.com/blaubaer01/csv-data-analyze/wiki/Graphical-view)
 3. tests
 4. process capability analysis
 5. linear regression analysis
