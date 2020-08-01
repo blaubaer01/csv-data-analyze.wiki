@@ -80,7 +80,7 @@ To start the 'csv-data-analyse.py'
 8. [easy table calculation](https://github.com/blaubaer01/csv-data-analyze/wiki/Easy-table-calculation)
 9. [add sequence number column](https://github.com/blaubaer01/csv-data-analyze/wiki/Add-sequence-number)
 10. [convert datetime column](https://github.com/blaubaer01/csv-data-analyze/wiki/Convert-datetime-column)
-11. get calendar info
+11. [get calendar information into column](https://github.com/blaubaer01/csv-data-analyze/wiki/get-calendar-info)
 12. delete or replace value/characters
 13. melt columns
 14. rename column
