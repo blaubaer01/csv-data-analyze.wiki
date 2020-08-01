@@ -85,7 +85,7 @@ To start the 'csv-data-analyse.py'
 13. melt columns
 14. rename column
 15. [save to CSV-file](https://github.com/blaubaer01/csv-data-analyze/wiki/Save-CSV-file)
-16. combine factor columns
+16. [combine factor columns](https://github.com/blaubaer01/csv-data-analyze/wiki/Combine-factor-columns)
 
 ### Mathematical functions:
 
