@@ -82,7 +82,7 @@ To start the 'csv-data-analyse.py'
 10. [convert datetime column](https://github.com/blaubaer01/csv-data-analyze/wiki/Convert-datetime-column)
 11. [get calendar information into column](https://github.com/blaubaer01/csv-data-analyze/wiki/get-calendar-info)
 12. [replace or delete value/characters/rows](https://github.com/blaubaer01/csv-data-analyze/wiki/replace-or-delete-characters)
-13. melt columns
+13. [melt columns](https://github.com/blaubaer01/csv-data-analyze/wiki/melt-columns)
 14. rename column
 15. [save to CSV-file](https://github.com/blaubaer01/csv-data-analyze/wiki/Save-CSV-file)
 16. [combine factor columns](https://github.com/blaubaer01/csv-data-analyze/wiki/Combine-factor-columns)
