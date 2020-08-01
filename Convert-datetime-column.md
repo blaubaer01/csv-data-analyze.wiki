@@ -10,6 +10,7 @@ Currently this functions are available:
 4. yyyy-mm-ddThh:mm:ss
 5. dd.mm.yyyy hh:mm:ss
 6. dd.mm.yyyy hh:mm
+7. dd.mm.yyyy
 
 all this will be convert in yyyy-mm-dd hh:mm:ss
 
