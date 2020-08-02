@@ -17,3 +17,5 @@ after your choice, you have to type the filter item. By object you have to pay a
 ![set filter](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/set_filter.png)
 
 ![filter table](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/set_filter_table.png)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
