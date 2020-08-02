@@ -23,3 +23,5 @@ Example
 [More about crosstable statistic - read into wikipedia](https://en.wikipedia.org/wiki/Contingency_table)
 
 Into the statistic analyze function **[point 7. contingency table](https://github.com/blaubaer01/csv-data-analyze/wiki/Contingengy-table-function)** you will have the further analyse possibility. 
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
