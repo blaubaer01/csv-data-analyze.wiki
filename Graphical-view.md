@@ -13,4 +13,6 @@ There are many different graphical function based on matplotlib and seaborn func
 9. Control Charts
 10. Pareto Charts
 11. Confidence Line Charts
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
  
