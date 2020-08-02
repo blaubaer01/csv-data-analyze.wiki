@@ -1,6 +1,9 @@
 ## **Welcome to the csv-data-analyze wiki!**
 
+### General Informations:
+ 
 [About csv-data-analyze project](https://github.com/blaubaer01/csv-data-analyze/wiki/About)
+
 
 
 The 'Easy Way' to use the program is to use the Anaconda Environment [Anaconda Installation](https://www.anaconda.com/ "Anaconda's Homepage")
