@@ -13,4 +13,6 @@ You have the possibility to show all columns, only the value columns, or a separ
 ![numerical](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/ds_nummerical.png)
 
 ![object](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/ds_objects.png)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
    
