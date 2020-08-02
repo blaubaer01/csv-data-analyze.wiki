@@ -19,3 +19,5 @@ this will input to a new column you have to choose a new name.
 Attention: to get this information of a choosed datetime column, you have to set first data-type to datetime in the program.
 
 ![Info of the date - picture](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/Info_of_date_function.png.png)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
