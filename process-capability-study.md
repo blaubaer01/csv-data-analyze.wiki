@@ -15,3 +15,5 @@ This function give you an graphical output.
 If the process datas are follow normal distribution, the output calc follow the standard calculation of Cp and Cpk.
 
 If not, the calculation follow the quantile method. DIN ISO 21 747 
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
