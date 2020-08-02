@@ -103,7 +103,7 @@ To start the 'csv-data-analyse.py'
 
 ### Plotting / graphical analyse function:
 
-graphical view --> Statistical functions number 2
+[graphical view](https://github.com/blaubaer01/csv-data-analyze/wiki/Graphical-view) --> Statistical functions number 2
 
 More Infos under:
 
