@@ -10,3 +10,4 @@ You have to choose the start-point of the sequence number and the column name.
 
 As all table function you have the possibility to save.
  
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
