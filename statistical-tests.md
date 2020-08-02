@@ -13,3 +13,5 @@ This function are currently available:
 All this test are statistical signification tests.  
 
 They base on packages scipy,statsmodels
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
