@@ -26,5 +26,5 @@ To start the 'csv-data-analyse.py'
 
 `python csv-data-analyse.py` 
 
-
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
 
