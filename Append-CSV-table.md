@@ -5,3 +5,5 @@ With this function it is possible to append table with the same columns numbers 
 Therefore you have to choose the to append CSV-file.
 
 ![picture append table](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/append_csv-table.png) 
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
