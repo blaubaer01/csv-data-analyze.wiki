@@ -20,4 +20,6 @@ Then choose the key-index columns.
 After that the tables will be merged with both columns.
 
 ![merge_funktion_picture](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/merge_csv_table.png)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
  
