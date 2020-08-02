@@ -1,4 +1,4 @@
-### csv-data-analyze - process capability analyse
+### csv-data-analyze - process capability study
 
 This function is used in the industries to analyse the quality of manufacturing process.
 
