@@ -59,5 +59,4 @@ You have the possibility to save the statistics as csv-table.
 
 After calculation you have to choose a column name. As with all table function you have the possibility to save the advanced column.
 
-
-
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
