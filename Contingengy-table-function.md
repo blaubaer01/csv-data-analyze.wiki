@@ -11,3 +11,5 @@ More about this statistic function under:
 [https://en.wikipedia.org/wiki/Contingency_table](https://en.wikipedia.org/wiki/Contingency_table)
 
 [http://faculty.washington.edu/yenchic/18W_425/Lec4_contingency.pdf](http://faculty.washington.edu/yenchic/18W_425/Lec4_contingency.pdf)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
