@@ -95,7 +95,7 @@ To start the 'csv-data-analyse.py'
 
 1. [simple descriptive statistitcs](https://github.com/blaubaer01/csv-data-analyze/wiki/simple-descriptive-statistic)
 2. [graphical view](https://github.com/blaubaer01/csv-data-analyze/wiki/Graphical-view)
-3. tests
+3. [statistical significance tests](https://github.com/blaubaer01/csv-data-analyze/wiki/statistical-tests)
 4. process capability analysis
 5. linear regression analysis
 6. MSA (Measurement System Analysis)
