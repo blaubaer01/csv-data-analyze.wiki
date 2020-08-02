@@ -46,7 +46,7 @@
 1. [simple descriptive statistitcs](https://github.com/blaubaer01/csv-data-analyze/wiki/simple-descriptive-statistic)
 2. [graphical view](https://github.com/blaubaer01/csv-data-analyze/wiki/Graphical-view)
 3. [statistical significance tests](https://github.com/blaubaer01/csv-data-analyze/wiki/statistical-tests)
-4. [process capability study](https://github.com/blaubaer01/csv-data-analyze/wiki/process-capability-analyse)
+4. [process capability study](https://github.com/blaubaer01/csv-data-analyze/wiki/process-capability-study)
 5. [Linear regression study](https://github.com/blaubaer01/csv-data-analyze/wiki/Linear-regression-study)
 6. [MSA (Measurement System Analysis)](https://github.com/blaubaer01/csv-data-analyze/wiki/MSA-Measurement-system-analysis)
 7. [contingency table](https://github.com/blaubaer01/csv-data-analyze/wiki/Contingengy-table-function)
