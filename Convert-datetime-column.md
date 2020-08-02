@@ -15,3 +15,5 @@ Currently this functions are available:
 all this will be convert in yyyy-mm-dd hh:mm:ss
 
 ![convert_date_time picture](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/convert_date_time.png)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
