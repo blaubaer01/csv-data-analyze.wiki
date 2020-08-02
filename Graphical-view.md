@@ -3,6 +3,9 @@
 There are many different graphical function based on matplotlib and seaborn functions available.
 
 1. Bar chart
+![single bar-chart](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/bar_chart1.png)
+
+![bar chart with group](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/bar-chart2.png)
 2. Pie chart
 3. Histogram
 4. Q-Q-Plot
