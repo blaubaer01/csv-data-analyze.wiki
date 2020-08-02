@@ -26,3 +26,5 @@ You have the possibility to see it into terminal or by print into an html-file.
 Example
 
 ![picture of data in html-file](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/show_table_in_browser.png)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
