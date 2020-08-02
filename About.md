@@ -27,3 +27,5 @@ It is necessary to install the following additional the packages:
  (or linux / download package / unzip / sudo python3 setup.py install)
 * -statsmodels
  `pip install statsmodels`
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
