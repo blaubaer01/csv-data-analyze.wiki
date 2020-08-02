@@ -1,0 +1,15 @@
+### csv-data-analyze - statistical tests
+
+This function are currently available:
+
+1. Test for normal distribution
+2. correlation
+3. t-test
+4. f-test
+5. ANOVA
+6. Outlier Test
+7. Median Test
+
+All this test are statistical signification tests.  
+
+They base on packages scipy,statsmodels
