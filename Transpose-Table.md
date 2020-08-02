@@ -11,3 +11,5 @@ transposed table
 ![tansposed table picture](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/trans_table_Auto.csv.png)
 
 To use this table you have to save and read this saved table.
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
