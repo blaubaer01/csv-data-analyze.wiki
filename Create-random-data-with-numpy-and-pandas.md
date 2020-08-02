@@ -10,3 +10,5 @@ With this function it is possible to create mathematical random data's
 ### 6. Create chi square distribution numbers
 ### 7. Create pareto distribution numbers
 ### 8. Create uniform distribution numbers
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
