@@ -33,3 +33,5 @@ Show in which columns data's are missing.
 With this function you can show the table into the browser.
 
 ![table into browser view](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/show_table_in_browser.png)
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
