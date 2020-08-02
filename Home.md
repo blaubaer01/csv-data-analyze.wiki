@@ -106,6 +106,9 @@ To start the 'csv-data-analyse.py'
 [graphical view](https://github.com/blaubaer01/csv-data-analyze/wiki/Graphical-view) --> Statistical functions number 2
 
 
+***
+
+
 **More Informations under:**
 
 [Website : csv-data-analyze (german language)](http://www.reh-webdesign.de/csv-data-analyze/howto/csv-data-analyze-de.html)
