@@ -8,3 +8,5 @@ In to the new column the content will be: [content first column & "_" & content 
 
 Example: content 1 = BMW, content 2 = X5 -> new column = BMW_X5
 
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
+
