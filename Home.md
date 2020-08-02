@@ -108,10 +108,6 @@ To start the 'csv-data-analyse.py'
 
 **More Informations under:**
 
-[Website : csv-data-analyze (german language)]
+[Website : csv-data-analyze (german language)](http://www.reh-webdesign.de/csv-data-analyze/howto/csv-data-analyze-de.html)
 
-(http://www.reh-webdesign.de/csv-data-analyze/howto/csv-data-analyze-de.html)
-
-[Website: csv-data-analyze (english language)]
-
-(http://www.reh-webdesign.de/csv-data-analyze/howto/csv-data-analyze-en.html)
+[Website: csv-data-analyze (english language)](http://www.reh-webdesign.de/csv-data-analyze/howto/csv-data-analyze-en.html)
