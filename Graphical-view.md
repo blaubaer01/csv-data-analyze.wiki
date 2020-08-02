@@ -17,13 +17,36 @@ There are many different graphical function based on matplotlib and seaborn func
 ![histogram](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/histogramm.png)
 
 4. Q-Q-Plot
+
+![qq-plot](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/q-q-plot.png)
+
 5. Line-chart (Time Series Plot)
+
+![line chart](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/line-chart_time-series.png)
+
 6. Group Plot
+
+![Group plot](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/groupplot.png)
+
 7. Scatter-Plot (X-Y Plot)
+
+![scatter plot](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/scatter-plot.png)
+
 8. [Categorical Plot](https://github.com/blaubaer01/csv-data-analyze/wiki/Categorical-Plots)
+
+![box plot](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/single-box-plot.png)
+
 9. Control Charts
+
+![x-chart](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/X-Chart.png)
+
 10. Pareto Charts
+
+![pareto chart](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/pareto-chart.png)
+
 11. Confidence Line Charts
+
+![confidence line chart](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/confidence_line_plot.png)
 
 [<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
  
