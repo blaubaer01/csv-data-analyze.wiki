@@ -2,8 +2,8 @@
 
 ## General Informations:
  
-[About "csv-data-analyze" project](https://github.com/blaubaer01/csv-data-analyze/wiki/About)
-https://github.com/blaubaer01/csv-data-analyze/wiki/Home/_edit
+[About **csv-data-analyze** project](https://github.com/blaubaer01/csv-data-analyze/wiki/About)
+
 [Howto install or run the app](https://github.com/blaubaer01/csv-data-analyze/wiki/How-to-install-or-run)
 
 ## Currently app functions:
