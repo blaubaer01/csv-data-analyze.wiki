@@ -2,6 +2,12 @@
 
 There are many different graphical function based on matplotlib and seaborn functions available.
 
+The program ask always the question about the value you would like to show. 
+
+In case of groups you have to do the input about the group column too.
+
+![menu picture](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/menu_graphical_charts.png)
+
 1. Bar chart
 
 ![single bar-chart](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/bar_chart1.png)
