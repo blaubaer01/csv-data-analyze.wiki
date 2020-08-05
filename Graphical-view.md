@@ -40,6 +40,11 @@ Examples of the possible Plots/Charts:
 
 ![scatter plot](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/scatter-plot.png)
 
+![scatter2](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/scatter-plot_w_r.png)
+
+![scatter3](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/scatter_joint.png)
+
+
 8. [Categorical Plot](https://github.com/blaubaer01/csv-data-analyze/wiki/Categorical-Plots)
 
 ![box plot](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/single-box-plot.png)
