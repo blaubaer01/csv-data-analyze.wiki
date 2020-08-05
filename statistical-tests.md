@@ -2,7 +2,7 @@
 
 This function are currently available:
 
-1. Test for normal distribution
+1. [Test for normal distribution](https://github.com/blaubaer01/csv-data-analyze/wiki/Test-of-normal-distribution)
 2. correlation
 3. t-test
 4. f-test
