@@ -6,11 +6,19 @@ This function is split into:
 
 2. two sample t-test
 
-3. two independent t-test
+3. two independent t-test ( in this case you have to start first normal distribution and f-test)
 
-For all this t-test you have to test if the data follow the normal distribution.
+![o-s-t-test](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/one-s-t-test.png)
 
-Only in this case  it is possible to do the significance test of means. 
+For all this t-test you have to test first a normal distribution test.
+
+Only if the data's follow a normal distribution the significance test of means make sense.
+
+More about t-test:
+
+[https://en.wikipedia.org/wiki/Student%27s_t-test](https://en.wikipedia.org/wiki/Student%27s_t-test)
+
+ 
 
 
 
