@@ -6,5 +6,5 @@ Therefore it is necessary that both distributions follow the normal distribution
 
 ![picture F-Test](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/f-test.png)
 
-More about the f-Test:
+More about the F-Test:
 [https://en.wikipedia.org/wiki/F-test](https://en.wikipedia.org/wiki/F-test) 
