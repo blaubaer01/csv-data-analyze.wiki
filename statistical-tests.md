@@ -8,7 +8,7 @@ This function are currently available:
 4. [F-Test](https://github.com/blaubaer01/csv-data-analyze/wiki/F-Test)
 5. [ANOVA](https://github.com/blaubaer01/csv-data-analyze/wiki/ANOVA)
 6. [Outlier Test](https://github.com/blaubaer01/csv-data-analyze/wiki/Outlier-Test)
-7. Median Test
+7. [Median Test](https://github.com/blaubaer01/csv-data-analyze/wiki/Median-Test)
 
 All this test are statistical signification tests.  
 
