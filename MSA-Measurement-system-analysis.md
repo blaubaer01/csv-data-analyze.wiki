@@ -5,14 +5,15 @@ A measurement systems analysis (MSA) is a thorough assessment of a measurement p
 
 In this function you have two options:
 
-** 1. procedure 1 -> MSA - V1 (Test the Measurement Equipment himself) **
+1. **procedure 1 -> MSA - V1 (Test the Measurement Equipment himself)**
+
 In this case you test the repeatability due to an master piece.
 The program calculate the Cg, Cgk and do an t-Test about the means.
 
 ![MSA-V1](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/MSA_V1.png)
 
 
-** 2. procedure 2 -> MSA - V2 (Test the Measurement Equipment in comparison to the parts and measure process) **
+2. **procedure 2 -> MSA - V2 (Test the Measurement Equipment in comparison to the parts and measure process)**
 In this case it is an typical Gage R&R Study. It use an ANOVA to compare the variances of repeatability and reproducibility.
 
 ![MSA-V2-Values](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/MSA-V2-Values.png)
