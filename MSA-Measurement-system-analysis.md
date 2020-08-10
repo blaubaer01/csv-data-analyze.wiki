@@ -14,6 +14,7 @@ The program calculate the Cg, Cgk and do an t-Test about the means.
 
 
 2. **procedure 2 -> MSA - V2 (Test the Measurement Equipment in comparison to the parts and measure process)**
+
 In this case it is an typical Gage R&R Study. It use an ANOVA to compare the variances of repeatability and reproducibility.
 
 ![MSA-V2-Values](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/MSA-V2-Values.png)
