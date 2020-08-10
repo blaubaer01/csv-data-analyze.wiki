@@ -5,7 +5,7 @@ This function are currently available:
 1. [Test for normal distribution](https://github.com/blaubaer01/csv-data-analyze/wiki/Test-of-normal-distribution)
 2. [correlation](https://github.com/blaubaer01/csv-data-analyze/wiki/correlation-between-value-columns-of-data-frame)
 3. [t-test](https://github.com/blaubaer01/csv-data-analyze/wiki/t---test)
-4. f-test
+4. [F-Test](https://github.com/blaubaer01/csv-data-analyze/wiki/F-Test)
 5. ANOVA
 6. Outlier Test
 7. Median Test
