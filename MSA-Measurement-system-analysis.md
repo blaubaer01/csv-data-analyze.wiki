@@ -22,5 +22,7 @@ In this case it is an typical Gage R&R Study. It use an ANOVA to compare the var
 ![MSA-V2](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/MSA_V2.png)
 
 
+More about: [https://en.wikipedia.org/wiki/Measurement_system_analysis](https://en.wikipedia.org/wiki/Measurement_system_analysis)
+
 [<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
  
