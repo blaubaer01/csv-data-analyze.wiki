@@ -9,7 +9,7 @@
 ## Currently app functions:
 
 ### create random data:
-[With this function you have the possibility to create random data's and save the into a CSV - File](https://github.com/blaubaer01/csv-data-analyze/wiki/Create-random-data-with-numpy-and-pandas)
+[With this function you have the possibility to create and save random data's into a CSV - File](https://github.com/blaubaer01/csv-data-analyze/wiki/Create-random-data-with-numpy-and-pandas)
 
 
 ### File functions:
