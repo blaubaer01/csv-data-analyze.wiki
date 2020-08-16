@@ -1,5 +1,7 @@
 ### csv-data-analyze - about
 
+![csv-data-analyze-logo](http://www.reh-webdesign.de/csv-data-analyze/howto/pics/csv-data-analyze.png)
+
 CSV-Data-Analyze is an Python3-Project of Ricky Helfgen.
 
 _This project is open source and is subject to the guidelines of GPL V3._
