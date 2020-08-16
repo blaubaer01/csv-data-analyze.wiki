@@ -2,7 +2,7 @@
 
 ![csv-data-analyze-logo](http://www.reh-webdesign.de/csv-data-analyze/howto/pics/csv-data-analyze.png)
 
-
+![csv-data-analyze logo](http://www.reh-webdesign.de/csv-data-analyze/howto/pics/csv-data-analyze.png)
 
 ## General Informations:
  
