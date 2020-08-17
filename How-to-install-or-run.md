@@ -3,7 +3,7 @@
 The 'Easy Way' to use the program is to use the Anaconda Environment [Anaconda Installation](https://www.anaconda.com/ "Anaconda's Homepage")
 
 Anaconda run on Windows/Linux and MacOS
-Downloadlink: https://www.anaconda.com/products/individual
+Downloadlink: [https://www.anaconda.com/products/individual](https://www.anaconda.com/products/individual)
 
 After installation:
 
@@ -11,12 +11,12 @@ After installation:
 2. Change into the Enviroments area (left side menu)
 3. Push the triangle behind the base(root) Button
 4. Select 'Open Terminal'
-5. Input command: conda install pip
-6. Input command: pip intall outlier-utils
+5. Input command: `conda install pip`
+6. Input command: `pip install outlier-utils`
 
 Start the Program into Anaconda Environment:
 
-To start the 'csv-data-analyse.py'
+To start the `csv-data-analyse.py`
 
 1. You have to navigate to the program folder:
 2. Start the terminal
