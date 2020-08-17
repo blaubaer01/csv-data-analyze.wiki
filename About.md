@@ -6,7 +6,7 @@ CSV-Data-Analyze is an Python3-Project of Ricky Helfgen.
 
 _This project is open source and is subject to the guidelines of GPL V3._
 
-**csv-data-analyze.py** tool works on shell.(this keeps it simple, but functions are strong)
+**csv-data-analyze.py** tool works on shell.(this keeps it simple, but functions are still strong)
 
 It is necessary to install the following additional the packages:
 
