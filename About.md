@@ -10,24 +10,24 @@ _This project is open source and is subject to the guidelines of GPL V3._
 
 It is necessary to install the following additional the packages:
 
-* -Pandas,
+* Pandas,
  `pip install pandas`
  (ubuntu: sudo apt install python3-pandas) 
-* -Matplotlib,
+* Matplotlib,
  `pip install --user matplotlib`
  (ubuntu: sudo apt install python3-matplotlib) 
-* -os,
+* os,
  `pip install os-sys` 
-* -scipy,
+* scipy,
  `pip install scipy` 
-* -numpy
+* numpy
  `pip install numpy`
-* -seaborn
+* seaborn
  `pip install seaborn`
-* -outlier
+* outlier
  `pip install outlier_utils` 
  (or linux / download package / unzip / sudo python3 setup.py install)
-* -statsmodels
+* statsmodels
  `pip install statsmodels`
 
 [<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
