@@ -16,3 +16,5 @@ With this function it is possible to replace entries.
 12. delete last row
 13. delete defined rows
 14. delete row contain string
+
+[<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
