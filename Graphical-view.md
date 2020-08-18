@@ -61,5 +61,11 @@ Examples of the possible Plots/Charts:
 
 ![confidence line chart](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/confidence_line_plot.png)
 
+12. 3d Plots
+
+![3d-scatter-plot](http://www.reh-webdesign.de/csv-data-analyze/howto/pictures/3d-scatter-plot.png)
+
+
+
 [<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
  
