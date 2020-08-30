@@ -1,5 +1,16 @@
 ### csv-data-analyze - Howto install / run
 
+### Download
+
+First download the zip package under:[https://github.com/blaubaer01/csv-data-analyze](https://github.com/blaubaer01/csv-data-analyze)
+
+Click there the button: Code  --> than the button 'Download ZIP'
+
+After download unzip the package.
+
+***
+### Install
+
 The 'Easy Way' to use the program is to use the Anaconda Environment [Anaconda Installation](https://www.anaconda.com/ "Anaconda's Homepage")
 
 Anaconda run on Windows/Linux and MacOS
