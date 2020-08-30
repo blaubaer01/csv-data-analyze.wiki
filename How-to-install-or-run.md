@@ -2,7 +2,7 @@
 
 ### Download
 
-First download the zip package under:[https://github.com/blaubaer01/csv-data-analyze](https://github.com/blaubaer01/csv-data-analyze)
+First download the zip package under: [https://github.com/blaubaer01/csv-data-analyze](https://github.com/blaubaer01/csv-data-analyze)
 
 Click there the button: Code  --> than the button 'Download ZIP'
 
