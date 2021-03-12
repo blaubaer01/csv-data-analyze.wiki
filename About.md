@@ -30,4 +30,6 @@ It is necessary to install the following additional the packages:
 * statsmodels
  `pip install statsmodels`
 
+[Video Tutorial](https://www.youtube.com/playlist?list=PLxTKii6vhQ6GF81RX7AL-gbjZgtImTrJn)
+
 [<< back](https://github.com/blaubaer01/csv-data-analyze/wiki)
